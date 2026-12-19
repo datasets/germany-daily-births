@@ -1,4 +1,4 @@
-Live births in Germany on every day from 2014 to 2025. About a quarter fewer babies are born on a Sunday than on a Friday, and yearly births fell from 795,000 in 2021 to 654,000 in 2025. From the Federal Statistical Office (Destatis).
+About a quarter fewer babies are born in Germany on a Sunday than on a Friday, and yearly births fell from 795,000 in 2021 to 654,000 in 2025. Live births in Germany on every day from 2014 to 2025. From the Federal Statistical Office (Destatis).
 
 This is a frozen snapshot of the 2025 report, retrieved on 19 December 2026 (see Upkeep).
 
