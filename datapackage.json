@@ -165,7 +165,8 @@
               "Sunday"
             ],
             "axis": {
-              "labelAngle": 0
+              "labelAngle": 0,
+              "labelExpr": "slice(datum.label,0,3)"
             }
           },
           "y": {
