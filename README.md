@@ -29,7 +29,7 @@ Daily figures are copied from Destatis table 12612-20 unchanged. The weekday and
 
 Source: Statistisches Bundesamt (Destatis), Statistischer Bericht Geburten 2025, table 12612-20 "Lebendgeborene nach Tagen, 2014 - 2025" (machine-readable sheet csv-12612-20), published 1 July 2026, https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Geburten/_inhalt.html, retrieved 19 December 2026. `archive/` holds the workbook as downloaded and `SHA256SUMS`.
 
-Terms: the workbook's imprint reads "© Statistisches Bundesamt (Destatis), 2026. Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet" (reproduction and distribution, also in extracts, permitted with source attribution). Please credit: Statistisches Bundesamt (Destatis), Statistischer Bericht Geburten 2025, table 12612-20.
+Terms: the workbook's imprint reads "© Statistisches Bundesamt (Destatis), 2026. Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet" (reproduction and distribution, also in extracts, permitted with source attribution). Destatis's [imprint page](https://www.destatis.de/DE/Service/Impressum/_inhalt.html) gives the same terms for its website and downloads: "Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellennachweis gestattet". Please credit: Statistisches Bundesamt (Destatis), Statistischer Bericht Geburten 2025, table 12612-20.
 
 ## Upkeep
 
